@@ -1,0 +1,7 @@
+# Keep line endings exactly as they are in the repository, whatever git's Windows settings say.
+# The Linux helper must keep Unix line endings, or Linux cannot start it ("python3\r: not found").
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.exe binary
+*.png binary
+*.ico binary
